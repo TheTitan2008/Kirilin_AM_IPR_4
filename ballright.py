@@ -39,7 +39,7 @@ def dep():
 def h(environ, start_response):
     s = dep()
     if s is None:
-        start_response("503 ebanoe ipr", [])
+        start_response("503 god damn ipr", [])
         return [b"fuck off"]
     with urlopen(s, timeout=2) as r:
         data = r.read()
